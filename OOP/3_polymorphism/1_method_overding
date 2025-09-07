@@ -1,0 +1,24 @@
+class Bird():
+    def fly(self):
+        print('bird is flying')
+
+
+class Engle(Bird):
+    def fly(self):
+        return 10000
+
+class Crow(Bird):
+    def fly(self):
+        return 4000
+
+b = Bird()
+b.fly()
+
+engle= Engle()
+print(f'engle is flying {engle.fly()}')
+# engle.fly()
+
+
+crow= Crow()
+print(f'crow is flying {crow.fly()}')
+# crow.fly()
